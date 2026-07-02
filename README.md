@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=2496ED&center=true&vCenter=true&width=650&lines=QA+Automation+Engineer;Learning+Docker+%2B+Kubernetes+%2B+Terraform;Building+CI%2FCD+Pipelines+with+Tests+Baked+In;Becoming+a+DevOps+%2F+Platform+Engineer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2496ED&center=true&vCenter=true&width=780&lines=QA+Automation+Engineer;Learning+Docker+%2B+Kubernetes+%2B+Terraform;Building+CI%2FCD+Pipelines+with+Tests+Baked+In;Becoming+a+DevOps+%2F+Platform+Engineer" alt="Typing SVG" />
 
 </div>
 
